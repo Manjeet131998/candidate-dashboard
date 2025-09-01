@@ -1,0 +1,89 @@
+{
+  "id": 231,
+  "name": "William Sample",
+  "title": "Senior Product Manager",
+  "country": "United States",
+  "city": "Dallas",
+  "email": "williamsample@gmail.com",
+  "phone": "+91 9021232326",
+  "avatarUrl": "",
+  "skills": [
+    "HTML",
+    "CSS",
+    "Javascript"
+  ],
+  "availableFrom": "Jul 14, 2023",
+  "currentSalary": 6000,
+  "expectedSalary": 9000,
+  "noticePeriodDays": 90,
+  "dob": "1993-06-15",
+  "experienceYears": 5,
+  "relevantExperienceYears": 7,
+  "summary": "Submitted to Client",
+  "status": "Submitted to Client",
+  "salaryType": "Annual",
+  "currentEmploymentStatus": "Employed",
+  "languageSkills": "English (Elementary)",
+  "currentOrganization": "World Bank Group",
+  "fullAddress": "9400 Ashton Rd, Philadelphia, PA",
+  "socials": [
+    {
+      "platform": "linkedin",
+      "url": "https://linkedin.com/in/william"
+    },
+    {
+      "platform": "twitter",
+      "url": "https://twitter.com/william"
+    },
+    {
+      "platform": "github",
+      "url": "https://github.com/william"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "author": "John Doe",
+      "datetime": "2023-07-12T11:54:00",
+      "text": "Lorem dolor sit amet, consectetur adipiscing elit. Laboris occaecat ipsum.",
+      "associationsCount": 1
+    },
+    {
+      "id": "n2",
+      "author": "John Doe",
+      "datetime": "2023-07-12T11:54:00",
+      "text": "Second note for demo purposes with similar content.",
+      "associationsCount": 1
+    },
+    {
+      "id": "n3",
+      "author": "John Doe",
+      "datetime": "2023-07-12T11:34:00",
+      "text": "Third note snippet goes here. Cupidatat non proident.",
+      "associationsCount": 1
+    }
+  ],
+  "assignedJobs": [
+    {
+      "id": "j1",
+      "title": "Senior Product Manager",
+      "company": "Recruit CRM",
+      "assignedTo": "William Sample",
+      "assignedOn": "2023-07-10"
+    },
+    {
+      "id": "j2",
+      "title": "Senior Product Manager",
+      "company": "Recruit CRM",
+      "assignedTo": "William Sample",
+      "assignedOn": "2023-07-10"
+    },
+    {
+      "id": "j3",
+      "title": "Senior Product Manager",
+      "company": "Recruit CRM",
+      "assignedTo": "William Sample",
+      "assignedOn": "2023-07-10"
+    }
+  ]
+}
